@@ -1,0 +1,31 @@
+[build]
+  # Build command to create the production bundle
+  command = "npm run build"
+  # Directory where the built frontend files will be
+  publish = "dist/public"
+  # Functions directory
+  functions = "netlify/functions"
+
+[functions]
+  # Directory for serverless functions
+  directory = "netlify/functions"
+  # Node.js runtime version
+  node_bundler = "esbuild"
+
+# API routes redirect to serverless functions
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/api/:splat"
+  status = 200
+
+# Redirect all other requests to index.html for client-side routing (SPA)
+# This must be last so it doesn't override API routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Environment variables to set in Netlify dashboard:
+# - SESSION_SECRET: Secret key for session management
+# - DATABASE_URL: PostgreSQL connection string (if using database)
+# - NODE_ENV: Set to "production"

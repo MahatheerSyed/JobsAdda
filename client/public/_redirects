@@ -1,0 +1,5 @@
+# API routes go to Netlify Functions
+/api/*  /.netlify/functions/api/:splat  200
+
+# All other routes go to index.html for React Router
+/*      /index.html                      200
