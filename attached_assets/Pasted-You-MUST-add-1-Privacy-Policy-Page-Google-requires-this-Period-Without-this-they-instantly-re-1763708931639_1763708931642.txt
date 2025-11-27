@@ -1,0 +1,168 @@
+You MUST add:
+
+1. Privacy Policy Page
+
+Google requires this. Period.
+Without this, they instantly reject your site.
+
+It needs:
+
+Cookie usage
+
+Google AdSense data collection
+
+Third-party links
+
+Do NOT copy a generic one without editing. They detect duplicates.
+
+2. Disclaimer Page (Very important for job websites)
+
+Your site publishes job info. Google treats this category as high risk for misinformation.
+
+Your disclaimer should clearly say:
+
+You aren’t the recruiter
+
+You don’t guarantee job accuracy
+
+All logos belong to respective companies
+
+You only share information for educational/help purposes
+
+If you skip this, AdSense rejects you for “unclear content responsibility”.
+
+3. Terms & Conditions Page
+
+Not mandatory, but for job sites it boosts trust.
+Explains:
+
+What users can/can’t do
+
+Copyright rules
+
+Your liability limits
+
+4. Contact Page
+
+A simple email is not enough.
+Add:
+
+Contact form
+
+Business email
+
+Social links (optional but helpful)
+
+When a site doesn’t show a real contact method, Google treats it as spam.
+
+These technical & content improvements matter more than people think
+5. Add at least 20–30 real, original content pages
+
+Job sites get rejected because most people do:
+
+Copy/paste job descriptions
+
+Copy images
+
+Use AI to rewrite job posts without adding unique value
+
+Your site needs:
+
+Full job details
+
+Skills required
+
+Eligibility explained in your own words
+
+Step-by-step apply guide
+
+Salary info
+
+Selection process
+
+Deadlines clearly highlighted
+
+Basically, don’t be a “job aggregator”. Be a “job guide”.
+
+6. Add a blog or resources section
+
+This increases content depth.
+
+Example topics:
+
+Resume writing tips
+
+Off-campus hiring process
+
+Top IT skills for freshers
+
+How to prepare for HR interview
+
+How to crack TCS NQT, Wipro NLTH, etc.
+
+Even 5–10 long articles help a lot.
+
+7. Clean navigation
+
+Your header should include:
+Home | Jobs | About | Contact | Privacy | Disclaimer | Terms
+
+Google reviewers manually check the structure.
+
+8. Add a Sitemap + Robots.txt
+
+You likely don’t have this yet.
+
+Sitemap improves crawling
+
+Robots.txt avoids indexing admin pages
+
+Tiny thing, big impact.
+
+9. Fix broken links and empty pages
+
+If even one page shows “No data” or “Coming soon”, rejection is guaranteed.
+
+Double-check:
+
+Every job link works
+
+No dummy content
+
+No placeholder lorem text
+
+10. Make sure your logo, favicon, and brand name look professional
+
+A site called “Jobs Adda Freshers” with a generic logo looks low-effort.
+A strong brand makes you look legitimate.
+
+What you're already good on (based on project file)
+
+✔ Proper frontend structure (React, Shadcn UI)
+✔ Admin feature
+✔ Proper job listings
+✔ About Page
+✔ Footer
+✔ External job links
+✔ Clean UI and navigation
+✔ Authentication (good for trust)
+
+What’s missing is mostly policy + SEO + AdSense-required pages.
+
+In short, add these ASAP:
+
+Privacy Policy
+
+Disclaimer
+
+Terms & Conditions
+
+Contact (with form)
+
+Sitemap.xml
+
+Robots.txt
+
+20+ high-quality job posts
+
+5+ blog articles (optional but helps)
